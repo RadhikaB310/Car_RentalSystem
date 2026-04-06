@@ -31,13 +31,8 @@ This project is ideal for beginners and useful for interview preparation.
 
 ## 📂 Project Structure
 
-Car Rental System
-│
-├── Car.java
-├── Customer.java
-├── Rental.java
-├── CarRentalSystem.java
-└── Main.java
+<img width="310" height="233" alt="image" src="https://github.com/user-attachments/assets/06b6d7a8-1935-41ad-9225-2de1641f7fc7" />
+
 
 
 ---
